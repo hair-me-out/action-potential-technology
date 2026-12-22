@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#0B1017"/>
+  <defs>
+    <linearGradient id="ap-grad" x1="8" y1="40" x2="56" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="48%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#FB7185"/>
+    </linearGradient>
+  </defs>
+  <path
+    d="M11 36C11 30 17 28 21 31C25 34 27 14 31 14C35 14 36 47 40 47C44 47 44 26 50 26C54 26 55 31 53 35C51 39 45 38 41 35"
+    stroke="url(#ap-grad)"
+    stroke-width="4.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
